@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./hero3d.svg" width="100%" alt="NAXYNHZN, skill berputar 3D" />
+
 <img src="./profile.svg" width="100%" alt="Naufal Hafidz N - naxynhzn" />
 
 <br/>
@@ -27,5 +29,31 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=naxynhzn&label=PROFILE+VIEWS&color=10B981&style=for-the-badge" alt="Profile views" />
+
+
+### Klik untuk menjalankan perintah
+
+<details>
+<summary><code>$ whoami</code></summary>
+<br/>
+Naufal Hafidz, mahasiswa Teknik Informatika Universitas Muhammadiyah Ponorogo.
+</details>
+
+<details>
+<summary><code>$ ls skills/</code></summary>
+<br/>
+HTML, CSS, JavaScript, Python, PHP, C++, dan UI/UX.
+</details>
+
+<details>
+<summary><code>$ ./hire_me.sh</code></summary>
+<br/>
+Menerima pembuatan website dan perbaikan website yang error.<br/>
+<a href="mailto:naufalhafidzn@gmail.com">Kirim email</a>
+</details>
+
+<br/>
+
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Kontribusi 3D" />
 
 </div>
