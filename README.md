@@ -4,11 +4,6 @@
 
 <img src="./profile.svg" width="100%" alt="Naufal Hafidz N - naxynhzn" />
 
-<br/>
-
-<a href="https://www.instagram.com/naufalhafidzn/"><img src="https://img.shields.io/badge/Instagram-naufalhafidzn-10B981?style=for-the-badge&logo=instagram&logoColor=10B981&labelColor=030712" alt="Instagram" /></a>
-<a href="mailto:naufalhafidzn@gmail.com"><img src="https://img.shields.io/badge/Email-Hubungi_Saya-0D9488?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=030712" alt="Email" /></a>
-
 <br/><br/>
 
 <picture>
@@ -17,6 +12,11 @@
 </picture>
 
 <br/><br/>
+
+<br/>
+
+<a href="https://www.instagram.com/naufalhafidzn/"><img src="https://img.shields.io/badge/Instagram-naufalhafidzn-10B981?style=for-the-badge&logo=instagram&logoColor=10B981&labelColor=030712" alt="Instagram" /></a>
+<a href="mailto:naufalhafidzn@gmail.com"><img src="https://img.shields.io/badge/Email-Hubungi_Saya-0D9488?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=030712" alt="Email" /></a>
 
 <code>naxynhzn@github:~$ ./stats --show</code>
 
