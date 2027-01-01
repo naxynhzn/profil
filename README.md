@@ -11,7 +11,10 @@
 
 <br/><br/>
 
-<code>naxynhzn@github:~$ echo "Building things, breaking things, learning things."</code>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <img alt="Naufal Hafidz N Banner" src="./dark.svg" width="100%">
+</picture>
 
 <br/><br/>
 
