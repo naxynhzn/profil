@@ -11,19 +11,15 @@
 
 <br/>
 
-<a href="https://www.instagram.com/naufalhafidzn/"><img src="https://img.shields.io/badge/Instagram-naufalhafidzn-10B981?style=for-the-badge&logo=instagram&logoColor=10B981&labelColor=030712" alt="Instagram" /></a>
-<a href="mailto:naufalhafidzn@gmail.com"><img src="https://img.shields.io/badge/Email-Hubungi_Saya-0D9488?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=030712" alt="Email" /></a>
-
-<code>naxynhzn@github:~$ ./stats --show</code>
+<a href="https://www.instagram.com/naufalhafidzn/"><img src="./ig.svg" alt="Instagram naufalhafidzn" /></a>
+<a href="mailto:naufalhafidzn@gmail.com"><img src="./mail.svg" alt="Email" /></a>
 
 <br/><br/>
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=naxynhzn&include_all_commits=true&show_icons=true&bg_color=030712&title_color=10B981&text_color=94A3B8&icon_color=34D399&border_color=0D9488&border_radius=16" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=naxynhzn&layout=compact&bg_color=030712&title_color=10B981&text_color=94A3B8&border_color=0D9488&border_radius=16" alt="Bahasa Teratas" />
+<img src="./stats.svg" width="100%" alt="Statistik GitHub naxynhzn" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=naxynhzn&background=030712&border=0D9488&stroke=1F2937&ring=10B981&fire=34D399&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=10B981&sideLabels=94A3B8&dates=94A3B8&border_radius=16" alt="GitHub Streak" />
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=naxynhzn&label=PROFILE+VIEWS&color=10B981&style=for-the-badge" alt="Profile views" />
 
+<img src="https://komarev.com/ghpvc/?username=naxynhzn&label=PROFILE+VIEWS&color=10B981&style=flat-square&labelColor=030712" alt="Profile views" />
+
+</div>
