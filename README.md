@@ -24,14 +24,8 @@
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=naxynhzn&background=030712&border=0D9488&stroke=1F2937&ring=10B981&fire=34D399&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=10B981&sideLabels=94A3B8&dates=94A3B8&border_radius=16" alt="GitHub Streak" />
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=naxynhzn&label=PROFILE+VIEWS&color=10B981&style=for-the-badge" alt="Profile views" />
-
-
-
-
+<br/><br/>
 <br/>
 
 <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Kontribusi 3D" />
