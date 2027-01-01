@@ -2,10 +2,6 @@
 
 <img src="./hero3d.svg" width="100%" alt="NAXYNHZN, skill berputar 3D" />
 
-<img src="./profile.svg" width="100%" alt="Naufal Hafidz N - naxynhzn" />
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <img alt="Naufal Hafidz N Banner" src="./dark.svg" width="100%">
