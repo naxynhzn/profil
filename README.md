@@ -7,16 +7,13 @@
   <img alt="Naufal Hafidz N Banner" src="./dark.svg" width="100%">
 </picture>
 
+<img src="./stats.svg" width="100%" alt="Statistik GitHub naxynhzn" />
 <br/><br/>
 
 <br/>
 
 <a href="https://www.instagram.com/naufalhafidzn/"><img src="./ig.svg" alt="Instagram naufalhafidzn" /></a>
 <a href="mailto:naufalhafidzn@gmail.com"><img src="./mail.svg" alt="Email" /></a>
-
-<br/><br/>
-
-<img src="./stats.svg" width="100%" alt="Statistik GitHub naxynhzn" />
 
 <br/><br/>
 
