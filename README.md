@@ -11,14 +11,6 @@
 
 <br/><br/>
 
-<code>naxynhzn@github:~$ echo "Building things, breaking things, learning things."</code>
-
-<br/><br/>
-
-<code>naxynhzn@github:~$ ./stats --show</code>
-
-<br/><br/>
-
 <img height="170" src="https://github-readme-stats.shion.dev/api?username=naxynhzn&include_all_commits=true&show_icons=true&bg_color=030712&title_color=10B981&text_color=94A3B8&icon_color=34D399&border_color=0D9488&border_radius=16" alt="GitHub Stats" />
 <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=naxynhzn&layout=compact&bg_color=030712&title_color=10B981&text_color=94A3B8&border_color=0D9488&border_radius=16" alt="Bahasa Teratas" />
 
